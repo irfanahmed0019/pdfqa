@@ -16,7 +16,7 @@ The embedding and language-model parts are not in it.
 You need Python 3.9 or newer.
 
     pip install -r requirements.txt
-    python pdfqa.py paper.pdf "What optimizer was used for training?"
+    python pdfqa.py paper.pdf "Which optimizer was used for training?"
 
 Leave the question out to ask several questions in a row. Press Enter on an
 empty line to quit.
@@ -28,10 +28,13 @@ To try it on a real paper:
 
 Tests: `python -m unittest`
 
-## What it prints
+## Example
 
-    [page 8, score 6.18]
-      - For the base model, we use a rate of Pdrop = 0.1.
+This is the tool running on the "Attention Is All You Need" paper. The first
+question finds the right sentence on page 7. The second has nothing to do with
+the paper, so it says so.
+
+![pdfqa running on a sample PDF](docs/example.svg)
 
 Each result is a page, a score, and the one or two sentences in that passage
 that match the question best. It is a pointer to where the answer is, not a
@@ -59,7 +62,7 @@ written answer.
   nothing, instead of showing weak results. The threshold came from testing on
   one paper, so it may need changing for other documents.
 
-## Where it fails
+## One case where it fails
 
 I tested on the "Attention Is All You Need" paper. This one fails:
 
