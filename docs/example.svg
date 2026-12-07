@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="428" viewBox="0 0 900 428"><rect width="100%" height="100%" rx="8" fill="#1e1e1e"/>
+<text x="20" y="38" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#9cdcfe" xml:space="preserve">$ python pdfqa.py attention.pdf "Which optimizer was used for training?"</text>
+<text x="20" y="59" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">Loaded 71 chunks.</text>
+<text x="20" y="80" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#dcdcaa" xml:space="preserve">[page 7, score 7.64]</text>
+<text x="20" y="101" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - 5.3 Optimizer We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ϵ = 10−9.</text>
+<text x="20" y="122" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - The big models were trained for 300,000 steps (3.5 days).</text>
+<text x="20" y="143" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#dcdcaa" xml:space="preserve">[page 7, score 1.88]</text>
+<text x="20" y="164" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - For our base models using the hyperparameters described throughout the paper, each training step</text>
+<text x="20" y="185" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">     took</text>
+<text x="20" y="206" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - 5.2 Hardware and Schedule We trained our models on one machine with 8 NVIDIA P100 GPUs.</text>
+<text x="20" y="227" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#dcdcaa" xml:space="preserve">[page 7, score 1.85]</text>
+<text x="20" y="248" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - 5.4 Regularization We employ three types of regularization during training: 7</text>
+<text x="20" y="269" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">  - We varied the learning rate over the course of training, according to the formula: lrate = d−0.5</text>
+<text x="20" y="290" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">     model · min(step_num−0.5, step_num · warmup_steps−1.5) (3) This corresponds to increasing the </text>
+<text x="20" y="311" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">    learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter </text>
+<text x="20" y="332" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">    proportionally to the inverse square root of the step number.</text>
+<text x="20" y="353" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#9cdcfe" xml:space="preserve">$ python pdfqa.py attention.pdf "What is the capital of France?"</text>
+<text x="20" y="374" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">Loaded 71 chunks.</text>
+<text x="20" y="395" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4" xml:space="preserve">I could not find anything in this PDF that matches the question.</text>
+</svg>
